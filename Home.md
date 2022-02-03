@@ -10,7 +10,7 @@ Unearthed adds a configurable stone type replacer and 19 new stone types.
 
  Reading about how Unearthed generation is structured beforehand is recommended. 
 
- * The current default configuration is heavily WIP and might change in the future, but the configuration system is mostly finished. *
+ *The current default configuration is heavily WIP and might change in the future, but the configuration system is mostly finished.*
 
 ## Stone types
 
