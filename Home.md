@@ -18,27 +18,27 @@ Unearthed adds a configurable stone type replacer and 19 new stone types.
 
 ### Blocks that have ores & regoliths
 
-* #### Phyllite, Slate
+* **Phyllite, Slate**
   * Have all the blocks stone has
 
-* #### Gabbro, Rhyolite, Granodiorite, White Granite
+* **Gabbro, Rhyolite, Granodiorite, White Granite**
   * Similar to blackstone in schema 
 
-* #### Limestone, Beige Limestone, Grey Limestone
+* **Limestone, Beige Limestone, Grey Limestone**
   * Has cobbled & pillar variants 
  
-* #### Siltstone, Mudstone
+* **Siltstone, Mudstone**
   * Similar to sandstone 
 
 ### Blocks that have ores
 
-* #### Conglomerate 
+* **Conglomerate **
 
-* #### Granite, Andesite, Diorite, Sandstone
+* **Granite, Andesite, Diorite, Sandstone**
   * Unearthed adds ores for these vanilla stone types too
  
 ### Blocks that do not have ores/regoliths
 
-* #### Quartzite, Dolerite, Pillow Basalt, Dacite, Schist, Weathered Rhyolite, Lignite
+* **Quartzite, Dolerite, Pillow Basalt, Dacite, Schist, Weathered Rhyolite, Lignite**
   * Are mostly decorative
 
