@@ -1,4 +1,4 @@
-Regions define a set of [stone types](https://github.com/CorgiTaco/UnEarthed/wiki/Stone-Types) and generation parameters that are applied to Unearthed's underground generation. 
+Regions define a set of [stone types](https://github.com/CorgiTaco/UnEarthed/wiki/Stone-Types) and generation parameters that are applied to Unearthed's underground generation. They are stored as JSON files within a data pack in the path `data/\<namespace\>/uedata/regions`. They can be put into subfolders and specified as `\<subfolder-name\>/\<region\>` if you need to organize.
 ## JSON Format
 The region json object contains the following entries.
 
