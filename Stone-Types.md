@@ -1,4 +1,4 @@
-**Stone types** are custom data types used to replace blocks in world. They are stored as json files within a data pack in the path `data/<namespace>/uedata/stone_types`. It can also be nested inside other json objects that require a stone type.
+**Stone types** are custom data types used to replace blocks in world. They are stored as json files within a data pack in the path `data/<namespace>/uedata/stone_types`.
 
 ## JSON format
 The stone type json object contains the following entries.
