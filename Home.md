@@ -12,6 +12,10 @@ Unearthed adds a configurable stone type replacer and 19 new stone types.
 
  *The current default configuration is heavily WIP and might change in the future, but the configuration system is mostly finished.*
 
+## Possible Configurations
+
+ [WIP]
+
 ## Stone types
 
  The stone types added by Unearthed have different schemas of blocks, like stone types in vanilla do.
