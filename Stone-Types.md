@@ -8,7 +8,7 @@ The stone type json object contains the following entries.
 
   * replaces blocks in the `unearthed:replacable` tag
  
-
 Here is a simple footnote[^1].
 
-[^1]: My reference/
+
+[^1]: My reference.
