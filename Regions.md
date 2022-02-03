@@ -50,7 +50,6 @@ The region json object contains the following entries.
  Stone types can either be
 * An empty string (i.e. `""`) : does not replace anything.
 * A namespaced id of a stone type (i.e. `unearthed:phyllite`).
-* A nested stone type json object.
 
 ### Default values
 * **high_bound**, **strata_bound**, **deep_bound** is -0.7, 0.1, 0.5 by default.  
