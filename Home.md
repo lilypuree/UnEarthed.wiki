@@ -4,7 +4,7 @@ Unearthed adds a configurable stone type replacer and 19 new stone types.
 
 ## The Stone Replacer
 
- The stone replacer runs after most features from other mods already generated, making it highly compatible with many mods. It can be configured with a custom [worldgen datapack]. (https://github.com/lilypuree/UnEarthed/wiki/Unearthed-Datapack)
+ The stone replacer runs after most features from other mods already generated, making it highly compatible with many mods. It can be configured with a custom [worldgen datapack](https://github.com/lilypuree/UnEarthed/wiki/Unearthed-Datapack).
 
  You can add custom [Regions](https://github.com/lilypuree/UnEarthed/wiki/Regions) and [Stone types](https://github.com/lilypuree/UnEarthed/wiki/Stone-Types) to use in the stone replacer configuration, which will be loaded by Unearthed. These files don't need to be in the unearthed namespace. 
 
