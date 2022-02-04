@@ -1,8 +1,8 @@
-Regions define a set of [stone types](https://github.com/CorgiTaco/UnEarthed/wiki/Stone-Types) and generation parameters that are applied to Unearthed's underground generation. They are stored as JSON files within a data pack in the path `data/<namespace>/uedata/regions`. They can be put into subfolders and specified as `<subfolder-name>/<region>` if you need to organize.
+Regions define a set of [stone types](https://github.com/lilypuree/UnEarthed/wiki/Stone-Types) and generation parameters that are applied to Unearthed's underground generation. They are stored as JSON files within a data pack in the path `data/<namespace>/uedata/regions`. They can be put into subfolders and specified as `<subfolder-name>/<region>` if you need to organize.
 ## JSON Format
 The region json object contains the following entries.
 
-* **primary**: The settings for [primary generation]().  
+* **primary**: The settings for [primary generation](https://github.com/lilypuree/UnEarthed/wiki/Generation#primary-generation).  
 
   * **high**: Stone type used when primary noise is ***BELOW*** **high_bound**.  
   --------- This stone type will occur more frequently in higher y levels, hence the name.
@@ -24,7 +24,7 @@ The region json object contains the following entries.
   * **strata_flatness**: A float value above 0, determines the inclination of strata.
   --------- A value of 0 generates completely vertical stratum
 
-* **secondary**: The settings for [secondary generation]().
+* **secondary**: The settings for [secondary generation](https://github.com/lilypuree/UnEarthed/wiki/Generation#secondary-generation).
 
   * **top_layer_types**: List of stone types used for the top layer.
 
@@ -36,7 +36,7 @@ The region json object contains the following entries.
 
   * **deep_layer_depth**
 
-* **tertiary**: List of stone types used for [tertiary generation]().
+* **tertiary**: List of stone types used for [tertiary generation](https://github.com/lilypuree/UnEarthed/wiki/Generation#tertiary-generation).
 
 * **tertiary_cutoff**: A float value between (-1, 1). (Usually close to 1)  
   --------- Threshold used for tertiary generation. Lower values mean larger tertiary chunks.
