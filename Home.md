@@ -36,7 +36,7 @@ Unearthed adds a configurable stone type replacer and 19 new stone types.
 
 ### Blocks that have ores
 
-* **Conglomerate **
+* **Conglomerate**
 
 * **Granite, Andesite, Diorite, Sandstone**
   * Unearthed adds ores for these vanilla stone types too
