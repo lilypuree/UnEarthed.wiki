@@ -45,6 +45,7 @@ Unearthed adds a configurable stone type replacer and 19 new stone types.
 ### Blocks that do not have ores/regoliths
 
 * **Quartzite, Dolerite, Pillow Basalt, Dacite, Schist, Weathered Rhyolite, Lignite**
+
   * Are mostly decorative
   * Dacite can be generated like Basalt, with clay instead of soul soil
 
