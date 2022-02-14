@@ -27,6 +27,7 @@ Unearthed adds a configurable stone type replacer and 19 new stone types.
 
 * **Gabbro, Rhyolite, Granodiorite, White Granite**
   * Similar to blackstone in schema 
+  * White granite can be generated instead of cobblestone if snow is below the flowing lava block
 
 * **Limestone, Beige Limestone, Grey Limestone**
   * Has cobbled & pillar variants 
@@ -45,6 +46,10 @@ Unearthed adds a configurable stone type replacer and 19 new stone types.
 
 * **Quartzite, Dolerite, Pillow Basalt, Dacite, Schist, Weathered Rhyolite, Lignite**
   * Are mostly decorative
+  * Dacite can be generated like Basalt, with clay instead of soul soil
+
+Most stones except dacite and white granite have a renewable recipe
+
 
 
 
