@@ -46,3 +46,5 @@ Unearthed adds a configurable stone type replacer and 19 new stone types.
 * **Quartzite, Dolerite, Pillow Basalt, Dacite, Schist, Weathered Rhyolite, Lignite**
   * Are mostly decorative
 
+
+
